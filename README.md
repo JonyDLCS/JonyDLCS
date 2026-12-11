@@ -4,7 +4,7 @@
 
 # 👋✨ Hi, I'm Jonathan ✨👋
 
-I am starting to contribute more and care about my personal projects now. I like art and video games, might build something of that.
+I am a Software Engineer, I like to use multiple tools and experiment, but my main has always been React since the start.
 
 🇲🇽 Mexico
 
